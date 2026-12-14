@@ -196,7 +196,7 @@ export function BlogPostPage({ slug }: { slug: string }) {
 
           {post.sections?.map(sec => (
             <section key={sec.id} className="reveal border-t pt-10" aria-labelledby={sec.id}>
-              <h2 id={sec.id} className="font-display text-2xl font-bold text-ink md:text-3xl">{sec.heading}</h2>
+              <h2 id={sec.id} className="scroll-mt-24 font-display text-2xl font-bold text-ink md:text-3xl">{sec.heading}</h2>
               {sec.paragraphs.map(p => <p key={p.slice(0, 30)} className="mt-4 text-base leading-relaxed text-ink/80">{p}</p>)}
               {sec.points && (
                 <ul className="mt-4 grid gap-3 sm:grid-cols-2">
